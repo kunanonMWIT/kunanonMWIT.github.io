@@ -13,15 +13,26 @@
   },
   "dependencies": {
     "@astrojs/solid-js": "^7.1.6",
+    "@iconify-json/file-icons": "^1.2.2",
+    "@iconify-json/selfhst": "^1.2.36",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
+    "astro-icon": "^1.2.0",
     "d3": "^7.9.2",
     "solid-js": "^1.9.20",
     "tailwindcss": "^4.3.5",
     "three": "^0.187.0"
   },
   "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@iconify-json/devicon": "^1.2.85",
+    "@iconify-json/logos": "^1.2.21",
+    "@iconify-json/simple-icons": "^1.2.104",
+    "@iconify-json/thesvg-color": "^1.2.32",
+    "@iconify-json/vscode-icons": "^1.2.101",
     "@types/d3": "^7.4.3",
-    "@types/three": "^0.187.0"
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "unplugin-icons": "^24.0.0"
   }
 }

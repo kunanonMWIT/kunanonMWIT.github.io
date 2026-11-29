@@ -1,1 +1,61 @@
 @import "tailwindcss";
+
+@theme {
+	--color-accent-1: #ef9007;
+	--color-background-1: #f6d317;
+	--color-general: #ffffff;
+	--color-accent-2: #45bcee;
+	--color-background-2: #1e3f54;
+	--font-title: "Kode Mono", monospace;
+	--font-body: "Text Me One", sans-serif;
+}
+
+.flip {
+	display: block;
+	perspective: 1200px;
+	width: fit-content;
+	margin: 3rem auto;
+	text-align: left;
+}
+
+.flip-inner {
+	position: relative;
+	transform-style: preserve-3d;
+	transition: transform 600ms ease;
+}
+
+.flip-inner.no-transition {
+	transition: none;
+}
+
+.flip-front,
+.flip-back {
+	backface-visibility: hidden;
+	-webkit-backface-visibility: hidden;
+}
+
+.flip-front {
+	position: relative;
+}
+
+.flip-back {
+	position: absolute;
+	inset: 0;
+	transform: rotateY(180deg);
+}
+
+.flip,
+.flip-inner,
+.flip-front,
+.flip-back {
+	pointer-events: none;
+}
+
+.flip [data-tilt] {
+	pointer-events: auto;
+	margin: 0;
+}
+
+.flip-back [data-tilt] {
+	transform: none !important;
+}

@@ -1,17 +1,19 @@
 ---
 import '../styles/global.css';
+import Layout from '../layouts/Layout.astro';
+import Cards from '../components/Cards';
+import SocialMedia from '../components/SocialMedia';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1 class="text-4xl">My Website</h1>
-	</body>
-</html>
+<Layout>
+		<Cards client:load />
+		<SocialMedia client:load />
+		<script>
+			const start = Date.now();
+			const tick = () => {
+				document.title = String(Math.floor((Date.now() - start) / 1000));
+			};
+			tick();
+			setInterval(tick, 1000);
+		</script>
+</Layout>
